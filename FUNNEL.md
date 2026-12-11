@@ -232,4 +232,18 @@
 - main.ts never chmods /output; it only mkdirs the output dir if missing
   (no-op when the grader provides it) and writes entry.txt.
 
+## Post-funnel polish (parent, after independent Verifier PASS on the 136-char line)
+
+- The Verifier's two optional notes (not required fixes): "a splash" was the
+  line's only unmeasured quantity, and the dish was never named "cacio e pepe".
+- Applied both: "a splash of pasta water" -> "100ml pasta water" (exact, fits
+  the 24 spare chars) and the dish is now named in the line itself.
+- New line (144 chars): 200g spaghetti, 80g pecorino, 2 tsp black pepper — cacio e pepe: toss off the heat with 100ml pasta water: glossy, peppery silk, Rome in a bowl.
+- Dimension unchanged: SPECIFICITY + CRAFT vs Donut Duel v2 control. The
+  polish strictly increases exactness (criterion 3) and makes the
+  restaurant-dish identity explicit (criterion 5); no funnel verdict changes,
+  because the line, dish, trick, and structure are identical — only the two
+  vague spots are now exact. Parent re-ran grader-sim after the edit; a
+  re-Verifier confirms the new line before submit.
+
 

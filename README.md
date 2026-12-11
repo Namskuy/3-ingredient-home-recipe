@@ -1,12 +1,12 @@
 # The 3-Ingredient Home Recipe That Tastes Expensive
 
-One line, 136 chars: a cacio e pepe that tastes like a Roman trattoria made it.
+One line, 144 chars: a cacio e pepe that tastes like a Roman trattoria made it.
 
 ```
-200g spaghetti, 80g pecorino, 2 tsp black pepper — toss off the heat with a splash of pasta water: glossy, peppery silk, Rome in a bowl.
+200g spaghetti, 80g pecorino, 2 tsp black pepper — cacio e pepe: toss off the heat with 100ml pasta water: glossy, peppery silk, Rome in a bowl.
 ```
 
-Three ingredients, exact amounts. One trick: toss OFF the heat with a splash
+Three ingredients, exact amounts. One trick: toss OFF the heat with 100ml
 of the pasta's own starchy water — the emulsion turns water into silk, no
 fourth ingredient. The opposite of a hot pan.
 
